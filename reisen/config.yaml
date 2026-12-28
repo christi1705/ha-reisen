@@ -1,5 +1,5 @@
 name: Reisen
-version: "0.4.2"
+version: "0.4.3"
 slug: reisen
 description: Persönliche Reiseorganisation – Reisen, Buchungen und Dokumente an einem Ort
 url: https://github.com/christi1705/ha-reisen
@@ -19,4 +19,4 @@ options:
   carto_api_key: ""
 schema:
   default_currency: match(^[A-Z]{3}$)
-  carto_api_key: str?
+  carto_api_key: password?

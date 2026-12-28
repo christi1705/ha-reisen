@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.3
+- Carto-Schlüssel in den Add-on-Einstellungen als Passwortfeld markiert
+
 ## 0.4.2
 - **Ablauf als grobe Reiseübersicht:** nur noch Stationen (Übernachtungen) und Verbindungen; je Tag eine kompakte Zeile mit dem Programm, die in die Tagesansicht führt
 - Details (Orte, Restaurants, Aktivitäten) nur noch in der Tagesansicht
